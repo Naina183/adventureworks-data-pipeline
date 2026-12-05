@@ -1,0 +1,6 @@
+pandas
+pyarrow
+openpyxl
+vaderSentiment
+sqlalchemy
+psycopg2-binary

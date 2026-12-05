@@ -1,0 +1,21 @@
+# Python environments and local settings
+env/
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+
+# Local data and generated outputs
+rawdata/
+bronze/
+silver/
+gold/
+tableau_export/
+
+# Local metadata
+.DS_Store
+__MACOSX/
+.Rhistory
